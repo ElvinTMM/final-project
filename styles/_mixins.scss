@@ -1,0 +1,129 @@
+@use '_typography' as *;
+@use '_variables' as *;
+
+@mixin h1 {
+  font-family: $font-family-primary;
+  font-weight: $font-weight-bold;
+  font-size: 38px;
+  line-height: 1;
+  letter-spacing: 0;
+  background-image: $color-gradient-red_text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@mixin h2{
+  font-family: $font-family-primary;
+  font-weight: $font-weight-bold;
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: $color-main-regular;
+}
+
+@mixin h3{
+  font-family: $font-family-primary;
+  font-weight: $font-weight-bold;
+  font-size: 22px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: $color-main-regular;
+}
+
+@mixin h3-caps{
+  font-family: $font-family-primary;
+  font-weight: $font-weight-bold;
+  font-size: 14px;
+  line-height: 1;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: $color-main-regular;
+}
+
+@mixin h4{
+  font-family: $font-family-primary;
+  font-weight: $font-weight-bold;
+  font-size: 16px;
+  line-height: 1;
+  letter-spacing: 0;
+  color: $color-main-regular;
+}
+
+@mixin p{
+  font-family: $font-family-primary;
+  font-weight: $font-weight-regular;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0;
+  margin-bottom: 20px;
+  color: $color-paragraph;
+}
+
+
+@mixin ul-list {
+  font-family: $font-family-primary;
+  font-weight: $font-weight-regular;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0;
+  margin-bottom: 15px;
+  color: $color-paragraph;
+
+
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    position: relative;
+    padding-left: 16px; // Регулируйте этот отступ (расстояние от маркера до текста)
+    margin-bottom: 10px;
+
+    &::before {
+
+      content: "•";
+      color: $color-accent;
+
+
+      position: absolute;
+      left: 0;
+      top: 0;
+
+      width: 6px;
+      height: 6px;
+    }
+  }
+}
+
+@mixin ol-list {
+  // Базовые стили контейнера
+  font-family: $font-family-primary;
+  font-size: 18px;
+  line-height: 26px;
+  color: $color-paragraph;
+
+  list-style: none;
+  counter-reset: custom-counter;
+  padding-left: 0;
+
+  li {
+    position: relative;
+    margin-bottom: 15px;
+    padding-left: 20px;
+    counter-increment: custom-counter;
+
+    &::before {
+
+      content: counter(custom-counter) ".";
+
+      color: $color-accent;
+      font-weight: $font-weight-bold;
+
+      position: absolute;
+      left: 0;
+      top: 0;
+
+      width: 30px;
+      text-align: left;
+    }
+  }
+}
