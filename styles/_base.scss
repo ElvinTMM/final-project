@@ -14,7 +14,7 @@
 .top-section-wrapper {
   position: relative;
   background: $color-gradient-supersoft;
-  max-width: 1920px;
+  width: 1920px;
   margin-bottom: 20px;
 
   border-bottom-left-radius: 12px;
@@ -175,12 +175,12 @@
 .main{
 
   position: relative;
-  min-height: 113vh;
+  min-height: 135vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  overflow: hidden;
+
 
 
   &_title {
@@ -190,15 +190,14 @@
     line-height: 1;
     letter-spacing: 0;
     color: white;
-    //top: 0%;
-    transform: translate(-0%, -70%);
+    transform: translateY(73%);
   }
 
   &_scroll {
     position: absolute;
-    bottom: 73px;
+    bottom: 40%;
     left: 49%;
-    transform: translate(-4%, -25%);
+    transform: translate(-4%, 910%);
     color: white;
     transition: color 0.3s ease;
 
@@ -211,7 +210,7 @@
 /*advantages*/
 
 .advantages {
-  //padding-top: 100px;
+  padding-top: 50px;
   font-family: $font-family-primary;
 
   &__wrapper {
@@ -220,10 +219,11 @@
     gap: 62px;
     max-width: 1360px;
     margin: 0 auto;
+    padding-top: 63px;
   }
 
   &__list {
-    padding-top: 13px;
+    padding-top: 10px;
     list-style: none;
     margin: 0;
     flex-shrink: 0;
@@ -371,7 +371,7 @@
 
 .team {
   padding: 61px 0;
-  max-width: 1920px;
+  width: 1920px;
   font-family: $font-family-primary;
 
   &__card {
@@ -474,7 +474,7 @@
   padding: 1px 0;
   text-align: center;
   font-family: $font-family-primary;
-  max-width: 1920px;
+  width: 1920px;
 
   .container{
     max-width: 1720px;
@@ -533,7 +533,7 @@
 /*publication*/
 
 .publications {
-  max-width: 1920px;
+  width: 1920px;
   margin-top: 60px;
   padding: 30px;
   background-color: $color-grey-bg;
@@ -629,7 +629,7 @@
 /*footer*/
 
 .footer {
-  max-width: 1920px;
+  width: 1920px;
   padding: 30px 0;
   background-color: $color-grey-bg;
   font-family: $font-family-primary;
