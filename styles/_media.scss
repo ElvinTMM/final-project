@@ -1,0 +1,133 @@
+@use "typography" as *;
+
+/*desktop SD*/
+
+@media screen and (max-width: 1440px) {
+  .container{
+    max-width: 1320px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .bg_logo {
+    max-width: 697px;
+    max-height: 799px;
+  }
+
+/*main*/
+
+  .main{
+    min-height: 110vh;
+  }
+
+  .main_title{
+    transform: translate(0%, 0%);
+  }
+
+  .main_scroll{
+    transform: translate(-16%, 104%);
+  }
+
+  /*adventures*/
+
+  .advantages__wrapper{
+    max-width: 1080px;
+    margin-top: 60px;
+  }
+
+  .team__author{
+    padding-bottom: 30px;
+  }
+
+  .team__quote{
+    font-size: 39px;
+  }
+
+  .team__quote br{
+    display: none;
+  }
+  .team__name{
+    padding-bottom: 10px;
+  }
+
+  .team__dots{
+    margin-top: 32px;
+  }
+
+  /*publication*/
+
+  .publications{
+    margin: 0;
+  }
+
+  .publications__title br{
+    display: none;
+  }
+
+}
+
+/*tablet HD*/
+
+@media screen and (max-width: 1024px) {
+  .container{
+    max-width: 904px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .bg_logo {
+    max-width: 669px;
+    max-height: 768px;
+  }
+
+  .main{
+    min-height: 125vh;
+  }
+
+  .main_scroll{
+    transform: translate(-26%, 98%);
+  }
+
+/*main*/
+
+  .advantages__wrapper{
+    max-width: 1080px;
+    margin-top: 58px;
+  }
+
+  .advantages__list{
+    padding-top: 14px;
+  }
+
+  .advantages__content{
+    display: block;
+    padding-top: 10px;
+  }
+
+  .advantages__title {
+    padding: 0;
+    line-height: 1.2;
+  }
+
+  .advantages__text{
+    padding-top: 32px;
+    line-height: 1.6;
+  }
+
+  /*team*/
+
+  .team__name{
+    padding-top: 43px;
+  }
+
+}
+
+/*tablet SD*/
+
+@media screen and (max-width: 768px) {
+  .container{
+    max-width: 648px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}
