@@ -5,18 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="198a5911-9afa-4096-8b20-1a1b5085b787" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/watcherTasks.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/css/index.css.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/Logo.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/sprite.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles/_mixins.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles/_reset.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles/_typography.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles/_variables.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles/index.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/index.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sprite.svg" beforeDir="false" afterPath="$PROJECT_DIR$/sprite.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/_reset.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/_reset.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/index.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/index.scss" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -95,7 +90,12 @@
       <workItem from="1768754983386" duration="55000" />
       <workItem from="1768805423866" duration="2000" />
       <workItem from="1768843329159" duration="27000" />
-      <workItem from="1769102066519" duration="820000" />
+      <workItem from="1769102066519" duration="2828000" />
+      <workItem from="1769110751239" duration="3242000" />
+      <workItem from="1769146495924" duration="4243000" />
+      <workItem from="1769190774239" duration="12206000" />
+      <workItem from="1769268552700" duration="8074000" />
+      <workItem from="1769323240552" duration="9676000" />
     </task>
     <servers />
   </component>
