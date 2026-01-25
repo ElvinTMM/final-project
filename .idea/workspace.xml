@@ -4,15 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="198a5911-9afa-4096-8b20-1a1b5085b787" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/index.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css.map" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sprite.svg" beforeDir="false" afterPath="$PROJECT_DIR$/sprite.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/styles/_reset.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/_reset.scss" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/styles/index.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/index.scss" afterDir="false" />
-    </list>
+    <list default="true" id="198a5911-9afa-4096-8b20-1a1b5085b787" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -95,7 +87,7 @@
       <workItem from="1769146495924" duration="4243000" />
       <workItem from="1769190774239" duration="12206000" />
       <workItem from="1769268552700" duration="8074000" />
-      <workItem from="1769323240552" duration="9676000" />
+      <workItem from="1769323240552" duration="10215000" />
     </task>
     <servers />
   </component>
