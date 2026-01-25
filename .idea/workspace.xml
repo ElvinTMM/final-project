@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="198a5911-9afa-4096-8b20-1a1b5085b787" name="Changes" comment="" />
+    <list default="true" id="198a5911-9afa-4096-8b20-1a1b5085b787" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/img/publication/Publication-1.png" beforeDir="false" afterPath="$PROJECT_DIR$/img/publication/publication-1.png" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -87,7 +89,7 @@
       <workItem from="1769146495924" duration="4243000" />
       <workItem from="1769190774239" duration="12206000" />
       <workItem from="1769268552700" duration="8074000" />
-      <workItem from="1769323240552" duration="10590000" />
+      <workItem from="1769323240552" duration="10913000" />
     </task>
     <servers />
   </component>
