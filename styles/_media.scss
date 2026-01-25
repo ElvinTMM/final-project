@@ -12,6 +12,10 @@
     width: 100%;
   }
 
+  .top-section-wrapper{
+    width: 1440px;
+  }
+
   .bg_logo {
     max-width: 697px;
     max-height: 799px;
@@ -20,22 +24,30 @@
 /*main*/
 
   .main{
-    min-height: 110vh;
+    min-height: 135vh;
   }
 
   .main_title{
-    transform: translate(0%, 0%);
+    transform: translate(0%, 225%);
   }
 
   .main_scroll{
-    transform: translate(-16%, 104%);
+    transform: translate(-16%, 895%);
   }
 
   /*adventures*/
 
   .advantages__wrapper{
     max-width: 1080px;
-    margin-top: 60px;
+    margin-top: 120px;
+  }
+
+  .advantages__list{
+    padding-top: 14px;
+  }
+
+  .team{
+    width: 1440px;
   }
 
   .team__author{
@@ -61,10 +73,19 @@
 
   .publications{
     margin: 0;
+    width: 1440px;
   }
 
   .publications__title br{
     display: none;
+  }
+
+  .clients{
+    width: 1440px;
+  }
+
+  .footer{
+    width: 1440px;
   }
 
 }
