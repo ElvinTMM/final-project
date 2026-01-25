@@ -5,7 +5,33 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="198a5911-9afa-4096-8b20-1a1b5085b787" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/img/publication/Publication-1.png" beforeDir="false" afterPath="$PROJECT_DIR$/img/publication/publication-1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gulpfile.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/js/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/registration.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/index.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/Logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/3dlook.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/adtelligent.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/artprint.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/city-par.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/clickky.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/eco-leasing.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/hillel.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/ingratek.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/orangear.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/tapgerine.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/ultimatecard.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/clients/wannabiz.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/publication/publication-1.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/publication/publication-2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/publication/publication-3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/team.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/index.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/index.scss" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -89,7 +115,11 @@
       <workItem from="1769146495924" duration="4243000" />
       <workItem from="1769190774239" duration="12206000" />
       <workItem from="1769268552700" duration="8074000" />
-      <workItem from="1769323240552" duration="10913000" />
+      <workItem from="1769323240552" duration="12824000" />
+      <workItem from="1769337598626" duration="736000" />
+      <workItem from="1769338363700" duration="880000" />
+      <workItem from="1769339267722" duration="552000" />
+      <workItem from="1769339836088" duration="486000" />
     </task>
     <servers />
   </component>

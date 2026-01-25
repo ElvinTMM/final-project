@@ -50,6 +50,7 @@ table {
   width: 100%;
 }
 
+/*top-section-wrapper*/
 .top-section-wrapper {
   position: relative;
   background: linear-gradient(228.57deg, #323264 11.93%, #323264 57.17%, #643E72 87.46%);
@@ -581,6 +582,7 @@ table {
   letter-spacing: 0;
   margin-bottom: 15px;
   line-height: 1.2;
+  cursor: pointer;
 }
 .publications__title:hover {
   color: rgb(240, 20, 90);

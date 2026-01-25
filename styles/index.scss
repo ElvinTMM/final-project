@@ -11,6 +11,8 @@
   width: 100%;
 }
 
+/*top-section-wrapper*/
+
 .top-section-wrapper {
   position: relative;
   background: $color-gradient-supersoft;
@@ -55,7 +57,6 @@
     pointer-events: none;
   }
 }
-
 
 /*header*/
 
@@ -555,7 +556,6 @@
   }
 
   &__main-title {
-
     background: $color-gradient-red_text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -603,6 +603,7 @@
     letter-spacing: 0;
     margin-bottom: 15px;
     line-height: 1.2;
+    cursor: pointer;
 
     &:hover { color: $color-link-hover; }
   }
