@@ -8,6 +8,9 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/css/index.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sprite.svg" beforeDir="false" afterPath="$PROJECT_DIR$/sprite.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/_base.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/_base.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/styles/_media.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/_media.scss" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -97,7 +100,17 @@
       <workItem from="1769338363700" duration="880000" />
       <workItem from="1769339267722" duration="552000" />
       <workItem from="1769339836088" duration="13868000" />
-      <workItem from="1769355178324" duration="4136000" />
+      <workItem from="1769355178324" duration="4384000" />
+      <workItem from="1769360613271" duration="706000" />
+      <workItem from="1769362332896" duration="256000" />
+      <workItem from="1769367301675" duration="2175000" />
+      <workItem from="1769408189132" duration="431000" />
+      <workItem from="1769529664923" duration="9762000" />
+      <workItem from="1769579040518" duration="4061000" />
+      <workItem from="1769616372829" duration="8161000" />
+      <workItem from="1769625336089" duration="2103000" />
+      <workItem from="1769665966859" duration="3728000" />
+      <workItem from="1769675279288" duration="5933000" />
     </task>
     <servers />
   </component>

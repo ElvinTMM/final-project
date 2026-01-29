@@ -9,6 +9,7 @@
   width: 100%;
 }
 
+
 /*top-section-wrapper*/
 
 .top-section-wrapper {
@@ -58,6 +59,8 @@
 
 /*header*/
 
+
+
 .header {
   position: absolute;
   top: 0;
@@ -67,11 +70,19 @@
   padding-top: 50px;
   font-family: $font-family-primary;
 
+
   .container {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
   }
+
+  &__logo {
+    .logo-mobile {
+      display: none; // Скрываем мобильный логотип по умолчанию
+    }
+  }
+
 
   &__content {
     display: flex;
@@ -79,6 +90,8 @@
     align-items: flex-end;
     gap: 18px;
   }
+
+
 
   &__top {
     display: flex;
@@ -166,8 +179,8 @@
       color: $color-link-hover;
       border-bottom-color: $color-link-hover;
     }
-  }
 
+  }
 }
 
 /*main*/
@@ -627,6 +640,10 @@
 }
 
 /*footer*/
+
+.footer--mobile {
+  display: none;
+}
 
 .footer {
   width: 1920px;
