@@ -8,7 +8,7 @@ const gulpIf = require('gulp-if');
 const replace = require('gulp-replace');
 const deploy = require('gulp-gh-pages');
 
-const isProduction = true;
+const isProduction = false;
 
 const paths = {
     styles: {

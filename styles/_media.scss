@@ -1,7 +1,9 @@
 @use "typography" as *;
 
 
-
+.header__burger, .header__checkbox, .header__close {
+  display: none;
+}
 
 /*desktop SD*/
 
@@ -432,67 +434,192 @@
 
   @media screen and (max-width: 376px) {
 
+    body:has(#burger-checkbox:checked) {
+      overflow: hidden;
+    }
 
     .header {
       width: 100%;
       padding: 0;
-    }
+      background: transparent;
 
-    .header .container {
-      gap: 15px;
-    }
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
 
-    .header__top {
-      justify-content: space-between;
-      background: #F5F5FA33;
-      padding: 10px 16px;
-    }
+      &__top {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(245, 245, 250, 0.2);
+        padding: 10px 16px;
+        width: 100%;
+      }
 
+      &__address, &__social {
+        display: none !important;
+      }
 
-    .header__address{
-      display: none;
-    }
+      &__contacts {
+        display: flex;
+        align-items: center;
 
-    .header__contacts {
-      & > * {
-        &::before {
+        & > *::before {
           content: none !important;
         }
       }
+
+      .logo-mobile {
+        display: block !important;
+        padding: 0 0 0 15px;
+        width: 185px;
+      }
+
+      .logo-desktop {
+        display: none !important;
+      }
+
+      &__nav {
+        display: none;
+      }
     }
 
-    .header__social{
+    /*burger menu*/
+
+    .header__checkbox {
       display: none;
     }
 
-    .header__nav {
-      display: none; // Прячем основной список меню
+    .header__burger {
+      display: flex;
+      flex-direction: column;
+      width: 19px;
+      height: 15px;
+      cursor: pointer;
+      z-index: 50;
+
+      position: absolute;
+      top: 66px;
+      right: 23px;
+      row-gap: 3px;
+
+      span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background-color: #fff;
+        border-radius: 2px;
+        transition: 0.3s;
+      }
+
     }
 
-    // Здесь должен появиться ваш элемент "бургер"
-    .header__burger {
-      display: block;
+    .header__nav {
+      display: flex;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(50, 50, 100, 0.7);
+      z-index: 100;
+
+      justify-content: center;
+      align-items: flex-end;
+
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
     }
+
+    .header__menu {
+      background-color: #fff;
+      width: 95%;
+      height: 351px;
+      max-width: 359px;
+
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+
+      padding: 11px 11px ;
+      position: relative;
+      margin: 0;
+
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+
+
+    .header__checkbox:checked ~ .header__nav {
+      opacity: 1;
+      visibility: visible;
+
+      .header__menu {
+        transform: translateY(0);
+      }
+    }
+
+    .header__close {
+      display: block;
+      position: absolute;
+      top: 9px;
+      right: 14px;
+      font-size: 47px;
+      color: #EC6F5D;
+      cursor: pointer;
+      line-height: 0.8;
+    }
+
+    .header__list {
+      width: 100%;
+      list-style: none;
+      padding: 0;
+      margin-top: 53px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+
+    }
+
+
+    .header__list li {
+      width: 100%;
+    }
+
+    .header__link {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      background-color: #F5F5FA;
+      color: #24A3FF;
+      text-align: center;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 24px;
+      transition: background-color 0.2s, color 0.2s;
+
+      &:active, &.active {
+        background-color: #E6E6F0;
+      }
+
+      &:hover {
+        background-color: #e6e6f0;
+        color: #F0145A;
+        border-bottom: none;
+      }
+    }
+
+    /*burger menu*/
+
 
     .top-section-wrapper {
       width: 100%;
       overflow: hidden;
-    }
-
-    .header .container {
-      gap: 0;
-    }
-
-    .header .logo-mobile {
-
-      display: block !important;
-      padding-left: 15px;
-      width: 185px;
-
-    }
-
-    .header .logo-desktop {
-      display: none;
     }
 
     .bg_logo{

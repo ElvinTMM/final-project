@@ -8,8 +8,8 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/css/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/css/index.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/css/index.css.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gulpfile.js" beforeDir="false" afterPath="$PROJECT_DIR$/gulpfile.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sprite.svg" beforeDir="false" afterPath="$PROJECT_DIR$/sprite.svg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/styles/_base.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/_base.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/styles/_media.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/_media.scss" afterDir="false" />
     </list>
@@ -110,7 +110,11 @@
       <workItem from="1769616372829" duration="8161000" />
       <workItem from="1769625336089" duration="2103000" />
       <workItem from="1769665966859" duration="3728000" />
-      <workItem from="1769675279288" duration="5933000" />
+      <workItem from="1769675279288" duration="9400000" />
+      <workItem from="1769713571882" duration="63000" />
+      <workItem from="1769792617998" duration="4737000" />
+      <workItem from="1769798673239" duration="1059000" />
+      <workItem from="1769935698539" duration="11428000" />
     </task>
     <servers />
   </component>
