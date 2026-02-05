@@ -5,10 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="198a5911-9afa-4096-8b20-1a1b5085b787" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/pages/team.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/styles/team.scss" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/registration.html" beforeDir="false" afterPath="$PROJECT_DIR$/css/team.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/team.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/team.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/team.css.map" beforeDir="false" afterPath="$PROJECT_DIR$/css/team.css.map" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/team.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/team.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sprite.svg" beforeDir="false" afterPath="$PROJECT_DIR$/sprite.svg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/_base.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/_base.scss" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/team.scss" beforeDir="false" afterPath="$PROJECT_DIR$/styles/team.scss" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,7 +116,8 @@
       <workItem from="1769792617998" duration="4737000" />
       <workItem from="1769798673239" duration="1059000" />
       <workItem from="1769935698539" duration="13446000" />
-      <workItem from="1769949409754" duration="396000" />
+      <workItem from="1769949409754" duration="13395000" />
+      <workItem from="1770052474248" duration="5315000" />
     </task>
     <servers />
   </component>

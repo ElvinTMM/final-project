@@ -11,12 +11,28 @@
 <body>
 <header class="header">
     <div class="container">
+        <div class="header__top">
+            <div class="header__lang-switcher">
+                <a href="#" class="header__lang">Ук</a>
+                <a href="#" class="header__lang">Ру</a>
+                <a href="#" class="header__lang">En</a>
+            </div>
+            <div class="header__contacts">
+                <span class="header__address">Kyiv, Mechnikova str, 14/1</span>
+                <a href="tel:0800211927" class="header__phone">0800 211 927</a>
+                <a href="#" class="header__social">
+                    <svg width="24" height="24">
+                        <use xlink:href="../sprite.svg#fb__icon-team"></use>
+                    </svg>
+                </a>
+            </div>
+        </div>
         <div class="header__logo">
-            <svg class="logo-desktop" width="130" height="60">
-                <use xlink:href="./sprite.svg#logo"></use>
+            <svg class="logo-mobile" width="141.95" height="57">
+                <use xlink:href="../sprite.svg#logo_team"></use>
             </svg>
-            <svg class="logo-mobile" width="169" height="57">
-                <use xlink:href="./sprite.svg#logo-mobile"></use>
+            <svg class="logo-desktop" width="254" height="60">
+                <use xlink:href="../sprite.svg#logo-team__tablet"></use>
             </svg>
         </div>
 
@@ -27,22 +43,22 @@
                 <span></span><span></span><span></span>
             </label>
 
-            <div class="header__top">
-                <div class="header__lang-switcher">
-                    <a href="#" class="header__lang">Ук</a>
-                    <a href="#" class="header__lang">Ру</a>
-                    <a href="#" class="header__lang">En</a>
-                </div>
-                <div class="header__contacts">
-                    <span class="header__address">Kyiv, Mechnikova str, 14/1</span>
-                    <a href="tel:0800211927" class="header__phone">0800 211 927</a>
-                    <a href="#" class="header__social">
-                        <svg width="24" height="24">
-                            <use xlink:href="./sprite.svg#fb"></use>
-                        </svg>
-                    </a>
-                </div>
-            </div>
+<!--            <div class="header__top">-->
+<!--                <div class="header__lang-switcher">-->
+<!--                    <a href="#" class="header__lang">Ук</a>-->
+<!--                    <a href="#" class="header__lang">Ру</a>-->
+<!--                    <a href="#" class="header__lang">En</a>-->
+<!--                </div>-->
+<!--                <div class="header__contacts">-->
+<!--                    <span class="header__address">Kyiv, Mechnikova str, 14/1</span>-->
+<!--                    <a href="tel:0800211927" class="header__phone">0800 211 927</a>-->
+<!--                    <a href="#" class="header__social">-->
+<!--                        <svg width="24" height="24">-->
+<!--                            <use xlink:href="./sprite.svg#fb"></use>-->
+<!--                        </svg>-->
+<!--                    </a>-->
+<!--                </div>-->
+<!--            </div>-->
 
             <nav class="header__nav">
                 <div class="header__menu">
@@ -61,5 +77,162 @@
         </div>
     </div>
 </header>
+<main>
+    <section class="team">
+        <div class="container">
+
+            <h1 class="team__title">
+                We are used to taking responsibility and always guarantee honest, timely assistance, even in situations where most are powerless.
+            </h1>
+
+            <div class="team__grid">
+
+                <article class="team-card">
+                    <div class="team-card__image-wrapper">
+                        <img src="../images/team/team-1.jpg" alt="Alexander Alexandrovsky" class="team-card__image">
+                    </div>
+                    <div class="team-card__info">
+                        <div class="team-card__header">
+                            <h3 class="team-card__name">Alexander Alexandrovsky</h3>
+                            <a href="#" class="team-card__link-arrow">
+                                <svg width="32" height="32">
+                                    <use xlink:href="../sprite.svg#team-card__arrow-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="team-card__position">Managing partner</p>
+                    </div>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-card__image-wrapper">
+                        <img src="../images/team/team-2.jpg" alt="Evgeny Patrikeev" class="team-card__image">
+                    </div>
+                    <div class="team-card__info">
+                        <div class="team-card__header">
+                            <h3 class="team-card__name">Evgeny Patrikov</h3>
+                            <a href="#" class="team-card__link-arrow">
+                                <svg width="32" height="32">
+                                    <use xlink:href="../sprite.svg#team-card__arrow-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="team-card__position">Equity partner, Attorney-at-law</p>
+                    </div>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-card__image-wrapper">
+                        <img src="../images/team/team-3.jpg" alt="Vladislav Melnik" class="team-card__image">
+                    </div>
+                    <div class="team-card__info">
+                        <div class="team-card__header">
+                            <h3 class="team-card__name">Владислав Vladislav Melnik</h3>
+                            <a href="#" class="team-card__link-arrow">
+                                <svg width="32" height="32">
+                                    <use xlink:href="../sprite.svg#team-card__arrow-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="team-card__position">Associate</p>
+                    </div>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-card__image-wrapper">
+                        <img src="../images/team/team-4.jpg" alt="Sergey Binn" class="team-card__image">
+                    </div>
+                    <div class="team-card__info">
+                        <div class="team-card__header">
+                            <h3 class="team-card__name">Sergey Binn</h3>
+                            <a href="#" class="team-card__link-arrow">
+                                <svg width="32" height="32">
+                                    <use xlink:href="../sprite.svg#team-card__arrow-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="team-card__position">Associate</p>
+                    </div>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-card__image-wrapper">
+                        <img src="../images/team/team-5.jpg" alt="Oksana Kobzar" class="team-card__image">
+                    </div>
+                    <div class="team-card__info">
+                        <div class="team-card__header">
+                            <h3 class="team-card__name">Оксана Кобзарь</h3>
+                            <a href="#" class="team-card__link-arrow">
+                                <svg width="32" height="32">
+                                    <use xlink:href="../sprite.svg#team-card__arrow-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="team-card__position">Equity partner, Attorney-at-law</p>
+                    </div>
+                </article>
+
+                <article class="team-card">
+                    <div class="team-card__image-wrapper">
+                        <img src="../images/team/team-6.jpg" alt="Julia Wolk" class="team-card__image">
+                    </div>
+                    <div class="team-card__info">
+                        <div class="team-card__header">
+                            <h3 class="team-card__name">Julia Wolk</h3>
+                            <a href="#" class="team-card__link-arrow">
+                                <svg width="32" height="32">
+                                    <use xlink:href="../sprite.svg#team-card__arrow-icon"></use>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="team-card__position">Associate, Attorney-at-law</p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer footer--desktop">
+    <div class="container">
+
+            <div class="footer__address">
+                <span class="footer__text">Kyiv, Mechnikova str, 14/1</span>
+                <a href="#" class="footer__map-link">On map</a>
+            </div>
+            <p class="footer__copyright">© 2021 HLEGAL Law company, LLC</p>
+
+
+
+            <div class="footer__contacts">
+                <a href="#" class="footer__social">
+                    <svg width="38" height="38">
+                        <use xlink:href="../sprite.svg#fb-footer"></use>
+                    </svg>
+                </a>
+                <a href="tel:0800211927" class="footer__phone">0800 211 927</a>
+                <a href="mailto:contact@forstudy.space" class="footer__email">contact@forstudy.space</a>
+            </div>
+        </div>
+
+</footer>
+<footer class="footer footer--mobile">
+    <div class="container">
+        <div class="footer__address">
+            <span class="footer__text">Kyiv, Mechnikova str, 14/1</span>
+            <a href="#" class="footer__map-link">On map</a>
+        </div>
+
+        <div class="footer__contacts">
+            <a href="#" class="footer__social">
+                <svg width="38" height="38"><use xlink:href="../sprite.svg#fb-footer"></use></svg>
+            </a>
+            <a href="tel:0800211927" class="footer__phone">0800 211 927</a>
+            <a href="mailto:contact@forstudy.space" class="footer__email">contact@forstudy.space</a>
+        </div>
+
+        <p class="footer__copyright">© 2021 HLEGAL Law company, LLC</p>
+    </div>
+</footer>
 </body>
 </html>
